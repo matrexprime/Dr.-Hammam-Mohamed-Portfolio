@@ -577,7 +577,6 @@ header {
     flex-direction: column-reverse;
     padding: 32px 22px;
     margin: 2rem auto;
-    text-align: center;
     border-radius: 24px;
     gap: 32px;
   }
